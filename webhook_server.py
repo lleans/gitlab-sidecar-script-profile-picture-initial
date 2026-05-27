@@ -59,7 +59,7 @@ def create_app(config: dict, client: GitLabClient) -> Flask:
 
 def main() -> None:
     if not os.environ.get("WEBHOOK_SECRET"):
-        logging.warning("WEBHOOK_SECRET is not set — all requests will be accepted")
+        raise RuntimeError("WEBHOOK_SECRET is not set — refusing to start with open webhook endpoint")
     config = load_config()
     client = GitLabClient(
         base_url=config["gitlab_url"],
