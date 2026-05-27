@@ -1,0 +1,9 @@
+[Unit]
+Description=GitLab Initials Avatar Bulk Run
+
+[Service]
+Type=oneshot
+User=gitlab-avatar
+WorkingDirectory=/opt/gitlab-avatar-bot
+ExecStart=/opt/gitlab-avatar-bot/venv/bin/python avatar_gen.py --bulk
+EnvironmentFile=/opt/gitlab-avatar-bot/.env

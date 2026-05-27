@@ -1,0 +1,20 @@
+# Copy this to config.yaml and fill in your GitLab URL.
+# Secrets (GITLAB_TOKEN, WEBHOOK_SECRET) go in .env — never here.
+
+gitlab_url: https://your-gitlab-instance.example.com
+avatar_size: 200
+font_size_two: 80
+font_size_one: 100
+upload_delay_ms: 200
+webhook_port: 5123
+color_palette:
+  - "#1565C0"   # blue
+  - "#00695C"   # teal
+  - "#AD1457"   # pink
+  - "#6A1B9A"   # purple
+  - "#E65100"   # orange
+  - "#2E7D32"   # green
+  - "#4527A0"   # deep purple
+  - "#0277BD"   # light blue
+  - "#558B2F"   # light green
+  - "#37474F"   # blue-grey

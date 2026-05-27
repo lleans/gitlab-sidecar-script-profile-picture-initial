@@ -1,0 +1,15 @@
+[Unit]
+Description=GitLab Initials Avatar Webhook Receiver
+After=network.target
+
+[Service]
+Type=simple
+User=gitlab-avatar
+WorkingDirectory=/opt/gitlab-avatar-bot
+ExecStart=/opt/gitlab-avatar-bot/venv/bin/python webhook_server.py
+Restart=on-failure
+RestartSec=5
+EnvironmentFile=/opt/gitlab-avatar-bot/.env
+
+[Install]
+WantedBy=multi-user.target
